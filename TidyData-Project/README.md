@@ -5,6 +5,7 @@
 For this project, I used a dataset containing information about medalists from the 2008 Summer Olympics.
 The goal was to practice cleaning, reshaping, and analyzing data using Python and pandas while following tidy data principles.
 
+This project demonstrates how organizing and transforming raw data can make datasets easier to interpret, analyze, and visualize.
 
 ## Dataset Information:
 
