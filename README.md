@@ -25,3 +25,11 @@ For my second project, I worked with a dataset containing information about meda
 
 This project builds on my first project by focusing more on data cleaning and organization. While my Palmer Penguins Explorer project helped me practice creating interactive applications, my Tidy Data Project helped me understand how to prepare datasets for analysis. Together, these projects demonstrate my growing skills in Python, data manipulation, and data visualization.
 
+
+Project 3: Starbucks Nutrition Machine Learning App
+
+[View My Starbucks Nutrition Machine Learning App](https://malshyti-data-science-portfolio-fall2026-9x7ve3nff9bidbkohkxzu.streamlit.app/)
+
+For my third project, I developed an interactive Streamlit application that allows users to explore Starbucks nutritional data and predict nutritional values using machine learning. I implemented Linear Regression and K-Nearest Neighbors Regression, allowing users to select target variables, adjust hyperparameters, and evaluate model performance using R² Score, Mean Absolute Error, and data visualizations.
+
+This project builds on my previous two projects by combining interactive application development and data preparation with predictive machine learning. While my Palmer Penguins Explorer introduced me to Streamlit and my Tidy Data Project strengthened my data cleaning and organization skills, this project helped me understand how to train, test, and evaluate machine learning models. Together, these three projects demonstrate my growing skills in Python, data manipulation, data visualization, and predictive analytics.
