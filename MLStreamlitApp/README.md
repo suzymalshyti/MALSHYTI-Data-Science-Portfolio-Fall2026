@@ -5,6 +5,8 @@
 
 The Starbucks Nutrition Machine Learning App is an interactive application built using Python and Streamlit. It allows users to explore Starbucks drink nutritional information and use machine learning to predict nutritional values.
 
+The purpose of this project is to demonstrate how machine learning can identify relationships between nutritional variables, such as  calories, carb, fat, fiber, and protein. The application provides users with an accessible way to explore data, customize predictive models, and evaluate their performance without requiring prior programming experience.
+
 Users can:
 - Explore the Starbucks nutrition dataset.
 - Upload their own CSV file or use the Starbucks sample dataset.
@@ -16,8 +18,12 @@ Users can:
 - View a graph comparing actual and predicted values.
 
 ## 2. Dataset Source
+The Starbucks nutrition dataset was obtained from Kaggle and contains nutritional information for a variety of Starbucks beverages.
 
-The Starbucks nutrition dataset used in this project was used from Kaggle.
+The dataset includes nutritional variables such as calories, carb, fat, fiber, and protein. These variables allow users to explore relationships between nutritional characteristics and select a numerical target variable for prediction.
+
+Users can explore the provided sample dataset or upload their own CSV file to perform a customized machine learning analysis.
+
 
 **Dataset:** [Starbucks Nutrition Dataset on Kaggle](https://www.kaggle.com/datasets/utkarshx27/starbucks-nutrition))
 
@@ -97,7 +103,19 @@ Measures the average difference between predicted and actual values. Lower value
 
 The application also displays a scatterplot comparing actual values with predicted values to help users visualize model performance.
 
-## 8. References
+## 8. Limitations and Future Improvements 
+
+Although the application provides an interactive introduction to predictive machine learning, there are limitations that should be considered: 
+
+1. Model performance depends on the quality and size of the selected dataset.
+2. Missing values and outliers may affect prediction accuracy.
+3. Linear Regression may not capture complex, nonlinear relationships between nutritional variables.
+4. K-Nearest Neighbors Regression can be sensitive to feature scaling. 
+
+Future improvements could include additional machine learning models, expanded data visualizations, and feature scaling
+
+
+## 9. References
 
 1. [Kaggle](https://www.kaggle.com/) – Source of the Starbucks nutrition dataset used in this project.
 2. [Streamlit Documentation](https://docs.streamlit.io/) – Used as a reference for building the interactive application.
