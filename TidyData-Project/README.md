@@ -13,11 +13,12 @@ The dataset used in this project is 2008_medalists_all.csv, which contains infor
 
 
 The original dataset contained 46 columns. For my analysis, I selected five variables:
-medalist_name: Name of the Olympic medalist
-country_medal: Country represented by the medalist
-sport: Sport in which the medalist competed
-event_name: Name of the Olympic event
-medal: Type of medal received (gold, silver, or bronze)
+
+1. medalist_name: Name of the Olympic medalist
+2. country_medal: Country represented by the medalist
+3. sport: Sport in which the medalist competed
+4. event_name: Name of the Olympic event
+5. medal: Type of medal received (gold, silver, or bronze)
 
 I checked for missing values using isnull().sum() and found no missing values in the five selected columns. 
 I also used str.replace() to shorten event names and drop_duplicates() to remove duplicate records.
