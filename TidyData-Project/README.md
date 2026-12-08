@@ -43,6 +43,10 @@ Olympic Medal Distribution: A bar chart comparing gold, silver, and bronze medal
 Medalist Records by Sport: A bar chart comparing the number of medalist records across Olympic sports.
 Top Five Countries by Medalist Records: A pie chart showing the distribution of records among the five countries with the highest counts.
 
+## Limitations: 
+
+The analysis focuses on medalist records rather than official Olympic medal totals. Team events may contain multiple athlete records for a single medal awarded to a country. Therefore, the visualizations should be interpreted as comparisons of medalist records rather than official country medal rankings.
+
 ## Instructions: 
 
 1. Download the TidyData-Project folder from GitHub.
