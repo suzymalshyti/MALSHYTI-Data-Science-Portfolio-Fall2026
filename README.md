@@ -33,3 +33,11 @@ This project builds on my first project by focusing more on data cleaning and or
 For my third project, I developed an interactive Streamlit application that allows users to explore Starbucks nutritional data and predict nutritional values using machine learning. I implemented Linear Regression and K-Nearest Neighbors Regression, allowing users to select target variables, adjust hyperparameters, and evaluate model performance using R² Score, Mean Absolute Error, and data visualizations.
 
 This project builds on my previous two projects by combining interactive application development and data preparation with predictive machine learning. While my Palmer Penguins Explorer introduced me to Streamlit and my Tidy Data Project strengthened my data cleaning and organization skills, this project helped me understand how to train, test, and evaluate machine learning models. Together, these three projects demonstrate my growing skills in Python, data manipulation, data visualization, and predictive analytics.
+
+Project 4: Christmas Tree Sales Unsupervised Machine Learning App
+
+View My Christmas Tree Sales Unsupervised Learning App
+
+For my fourth project, I developed an interactive Streamlit application that allows users to explore U.S. Christmas tree sales data from 2010 to 2016 using unsupervised machine learning. I implemented K-Means Clustering, Hierarchical Clustering, and Principal Component Analysis (PCA), allowing users to select features, adjust hyperparameters, and identify patterns through cluster visualizations, dendrograms, explained variance, silhouette scores, and the elbow method.
+
+This project builds on my previous projects by expanding my understanding of supervised machine learning to unsupervised learning. While my Starbucks Nutrition App focused on predicting numerical values, this project helped me understand how machine learning can uncover patterns and relationships within data without a predefined target variable. Together, these four projects demonstrate my growing skills in Python, data manipulation, interactive application development, data visualization, and machine learning.
